@@ -48,10 +48,25 @@ const trails = [
         duration: 'שעה-שעתיים',
         stroller: false,
         icon: '🐪',
+        distanceFromKfar: 0,
         desc: 'רכיבה על גמלים בשביל מדברי מסביב לכפר. חוויה ייחודית לכל המשפחה! מתאים לילדים מגיל 4.',
         highlights: ['רכיבה על גמלים בדואית', 'נוף מדברי מרהיב', 'תצפית על הרי מואב'],
         tip: 'הזמינו מראש! הסיורים יוצאים בשעות קבועות.',
         waze: 'https://waze.com/ul?q=כפר הנוקדים'
+    },
+    {
+        name: 'תל ערד — סיור ארכיאולוגי',
+        difficulty: 'קל',
+        diffColor: '#4CAF50',
+        distance: '1.5 ק"מ',
+        duration: 'שעה-שעתיים',
+        stroller: true,
+        icon: '🏛️',
+        distanceFromKfar: 12,
+        desc: 'סיור בשרידי עיר כנענית בת 5,000 שנה ומבצר ישראלי. מקדש ייחודי עם מזבח ואבני מצבה.',
+        highlights: ['עיר כנענית משוחזרת', 'מקדש עם אבני מצבה', 'תצפית על מדבר יהודה'],
+        tip: 'שילבו עם ביקור בעיר ערד (15 דקות נסיעה). כניסה בתשלום.',
+        waze: 'https://waze.com/ul?q=תל ערד'
     },
     {
         name: 'שביל הנחש — מצדה (זריחה!)',
@@ -61,24 +76,11 @@ const trails = [
         duration: 'שעה עלייה',
         stroller: false,
         icon: '🏰',
+        distanceFromKfar: 18,
         desc: 'שביל העלייה ההיסטורי למצדה. מומלץ בזריחה! יוצאים בחושך ומגיעים לפסגה עם הזריחה מעל הרי מואב.',
         highlights: ['זריחה מעל ים המלח 🌅', 'שרידי ארמון הורדוס', 'תצפית 360° מהפסגה'],
         tip: 'יציאה ב-4:30 לפנות בוקר! קחו פנס ראש ומים. אפשר גם ברכבל (פתוח מ-8:00).',
         waze: 'https://waze.com/ul?q=מצדה'
-    },
-    {
-        name: 'עין גדי — נחל דוד (מסלול קצר)',
-        difficulty: 'קל-בינוני',
-        diffColor: '#FF9800',
-        distance: '1.5 ק"מ',
-        duration: 'שעה-שעתיים',
-        stroller: false,
-        icon: '🌴',
-        desc: 'מסלול קצר ויפהפה עד למפל דוד. מים זורמים, צל, ויעלים בדרך! מתאים לילדים.',
-        highlights: ['מפל דוד — 20 מטר גובה', 'יעלים ושפני סלע', 'צמחייה טרופית בלב המדבר'],
-        tip: 'הגיעו מוקדם בבוקר — האתר מתמלא מהר. סגור בימי שישי מ-15:00.',
-        link: 'https://www.parks.org.il/reserve-park/עין-גדי/',
-        waze: 'https://waze.com/ul?q=עין גדי שמורת טבע'
     },
     {
         name: 'נחל צאלים — מסלול קצר',
@@ -88,6 +90,7 @@ const trails = [
         duration: '2-3 שעות',
         stroller: false,
         icon: '🏜️',
+        distanceFromKfar: 22,
         desc: 'קניון מדברי מרהיב עם קירות צוק גבוהים ובריכות עונתיות. מהמסלולים היפים במדבר יהודה.',
         highlights: ['קניון צר ומרשים', 'תצפית על ים המלח', 'סיכוי לראות יעלים'],
         tip: 'לא מומלץ בימים חמים מאוד. קחו הרבה מים (3 ליטר לאדם).',
@@ -101,23 +104,26 @@ const trails = [
         duration: 'שעה + רחצה',
         stroller: true,
         icon: '🏖️',
+        distanceFromKfar: 30,
         desc: 'טיילת קצרה לאורך חוף ים המלח עם כניסה חופשית למים. צפים בלי מאמץ! מקלחות ושירותים.',
         highlights: ['ציפה במים — חוויה מטורפת!', 'בוץ ים המלח לטיפוח', 'חוף חינמי עם מתקנים'],
         tip: 'אל תכניסו את הראש למים! המלח צורב בעיניים. קחו מים מתוקים לשטיפה.',
         waze: 'https://waze.com/ul?q=עין בוקק חוף'
     },
     {
-        name: 'תל ערד — סיור ארכיאולוגי',
-        difficulty: 'קל',
-        diffColor: '#4CAF50',
+        name: 'עין גדי — נחל דוד (מסלול קצר)',
+        difficulty: 'קל-בינוני',
+        diffColor: '#FF9800',
         distance: '1.5 ק"מ',
         duration: 'שעה-שעתיים',
-        stroller: true,
-        icon: '🏛️',
-        desc: 'סיור בשרידי עיר כנענית בת 5,000 שנה ומבצר ישראלי. מקדש ייחודי עם מזבח ואבני מצבה.',
-        highlights: ['עיר כנענית משוחזרת', 'מקדש עם אבני מצבה', 'תצפית על מדבר יהודה'],
-        tip: 'שילבו עם ביקור בעיר ערד (15 דקות נסיעה). כניסה בתשלום.',
-        waze: 'https://waze.com/ul?q=תל ערד'
+        stroller: false,
+        icon: '🌴',
+        distanceFromKfar: 45,
+        desc: 'מסלול קצר ויפהפה עד למפל דוד. מים זורמים, צל, ויעלים בדרך! מתאים לילדים.',
+        highlights: ['מפל דוד — 20 מטר גובה', 'יעלים ושפני סלע', 'צמחייה טרופית בלב המדבר'],
+        tip: 'הגיעו מוקדם בבוקר — האתר מתמלא מהר. סגור בימי שישי מ-15:00.',
+        link: 'https://www.parks.org.il/reserve-park/עין-גדי/',
+        waze: 'https://waze.com/ul?q=עין גדי שמורת טבע'
     },
 ];
 
@@ -148,6 +154,25 @@ function renderTrip() {
             <p style="font-size:1.3em;font-weight:bold;color:#D2691E;">יום שישי-שבת, י״ט-כ׳ ניסן תשפ״ו</p>
             <p style="font-size:1.2em;">17-18 באפריל 2026</p>
             <p>פרשת אחרי מות</p>
+        </div>
+        <div class="card">
+            <h3>🗓️ לוח זמנים</h3>
+            <div style="margin-top:8px;">
+                <h4 style="color:#D2691E;margin-bottom:8px;">🏜️ יום שישי</h4>
+                <div style="border-right:3px solid #D2691E;padding-right:16px;margin-right:8px;">
+                    <p style="margin:8px 0;"><strong>14:00</strong> — הגעה לכפר הנוקדים 🐪</p>
+                    <p style="margin:8px 0;"><strong>14:00-18:30</strong> — התארגנות, סיור בכפר, גמלים</p>
+                    <p style="margin:8px 0;"><strong>18:50</strong> — 🕯️ הדלקת נרות שבת</p>
+                    <p style="margin:8px 0;"><strong>19:30</strong> — 🍽️ ארוחת ערב</p>
+                    <p style="margin:8px 0;"><strong>21:00</strong> — 🔥 מדורה + כוכבים</p>
+                </div>
+                <h4 style="color:#1B2A4A;margin:16px 0 8px;">✡️ שבת</h4>
+                <div style="border-right:3px solid #1B2A4A;padding-right:16px;margin-right:8px;">
+                    <p style="margin:8px 0;"><strong>בוקר</strong> — ☕ ארוחת בוקר</p>
+                    <p style="margin:8px 0;"><strong>אחרי ארוחת בוקר</strong> — 🥾 הליכה למסלול קרוב</p>
+                    <p style="margin:8px 0;"><strong>19:48</strong> — ⭐ צאת שבת</p>
+                </div>
+            </div>
         </div>
         <div class="card">
             <h3>🕯️ זמני שבת (אזור ערד)</h3>
@@ -259,7 +284,7 @@ function renderTrails() {
     document.getElementById('app').innerHTML = `
         <h2 class="section-title">🥾 מסלולים מומלצים</h2>
         <div class="card" style="background:linear-gradient(135deg,#FFF8E1,#FFF3E0);text-align:center;">
-            <p style="font-size:1.1em;">מסלולים במדבר יהודה 🏜️<br>מסודרים מהקל לקשה</p>
+            <p style="font-size:1.1em;">מסלולים במדבר יהודה 🏜️<br>מסודרים לפי מרחק מכפר הנוקדים</p>
         </div>
         ${trails.map(t => `
         <div class="card">
@@ -271,6 +296,7 @@ function renderTrails() {
                         <span style="background:${t.diffColor};color:white;padding:2px 10px;border-radius:12px;font-size:0.8em;">${t.difficulty}</span>
                         <span style="background:#E3F2FD;padding:2px 10px;border-radius:12px;font-size:0.8em;">📏 ${t.distance}</span>
                         <span style="background:#FCE4EC;padding:2px 10px;border-radius:12px;font-size:0.8em;">⏱️ ${t.duration}</span>
+                        ${t.distanceFromKfar > 0 ? `<span style="background:#FFF3E0;padding:2px 10px;border-radius:12px;font-size:0.8em;">🚗 ${t.distanceFromKfar} ק"מ מהכפר</span>` : '<span style="background:#E8F5E9;padding:2px 10px;border-radius:12px;font-size:0.8em;">📍 במקום</span>'}
                         ${t.stroller ? '<span style="background:#F3E5F5;padding:2px 10px;border-radius:12px;font-size:0.8em;">👶 נגיש לעגלות</span>' : ''}
                     </div>
                 </div>
