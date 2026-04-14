@@ -1,23 +1,25 @@
 // ===== DATA =====
+const imagePath = (fileName) => `assets/images/${fileName}`;
+
 const plants = [
-    { name: 'שיטה סלילנית', latin: 'Acacia raddiana', emoji: '🌳', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Acacia_raddiana_near_Yotvata.jpg/800px-Acacia_raddiana_near_Yotvata.jpg', desc: 'עץ המדבר המפורסם ביותר בישראל. גזע מפותל וצל רחב. מספק מזון ומחסה לבעלי חיים רבים במדבר.' },
-    { name: 'לוטם המדבר', latin: 'Thymelaea hirsuta', emoji: '🌿', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Thymelaea_hirsuta_1.jpg/800px-Thymelaea_hirsuta_1.jpg', desc: 'שיח ירוק-עד נפוץ במדבר הנגב ויהודה. עמיד בפני יובש קיצוני, עליו קטנים ומכוסים שערות.' },
-    { name: 'עירית גדולה', latin: 'Asphodelus ramosus', emoji: '🤍', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Asphodelus_ramosus_3.jpg/800px-Asphodelus_ramosus_3.jpg', desc: 'צמח בעל תפרחת לבנה גבוהה ומרשימה. פורח בחורף ובאביב. שכיח בשולי המדבר ובבתות.' },
-    { name: 'צבר', latin: 'Opuntia ficus-indica', emoji: '🌵', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Opuntia_ficus-indica_%28Indian_fig%29.jpg/800px-Opuntia_ficus-indica_%28Indian_fig%29.jpg', desc: 'קקטוס עם פירות מתוקים. סמל ישראלי. הובא מאמריקה הלטינית ופרוש בכל הארץ, במיוחד ליד יישובים ישנים.' },
-    { name: 'שושנת יריחו', latin: 'Anastatica hierochuntica', emoji: '🌹', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Anastatica_hierochuntica_in_Negev_%282%29.jpg/800px-Anastatica_hierochuntica_in_Negev_%282%29.jpg', desc: 'צמח מדבר מדהים שמתכווץ ליובש ונפתח שוב כשיש מים. נקרא גם "צמח התחייה". ניתן למצוא בנחלות יבשים.' },
-    { name: 'רותם המדבר', latin: 'Retama raetam', emoji: '🌾', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Retama_raetam_2.jpg/800px-Retama_raetam_2.jpg', desc: 'שיח מדברי גדול עם ענפים ירוקים ופרחים לבנים. מוזכר בתנ"ך — אליהו ישב תחת רותם אחד.' },
-    { name: 'אשחר ארצישראלי', latin: 'Calotropis procera', emoji: '💚', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Calotropis_procera_-_Apple_of_Sodom_-_%D7%90%D7%A9%D7%97%D7%A8_%D7%90%D7%A8%D7%A6%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99.jpg/800px-Calotropis_procera_-_Apple_of_Sodom_-_%D7%90%D7%A9%D7%97%D7%A8_%D7%90%D7%A8%D7%A6%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99.jpg', desc: 'ה"תפוח של סדום" — צמח מדברי עם פירות מנופחים שמתפוצצים למגע. נפוץ באזור ים המלח.' },
-    { name: 'מלוח קיפח', latin: 'Atriplex halimus', emoji: '🍃', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Atriplex_halimus_1.JPG/800px-Atriplex_halimus_1.JPG', desc: 'שיח סבלני למלחות הגדל באזורים צחיחים. עליו כסופים-אפורים. משמש כמאכל בדואי ומספוא לעדרים.' },
+    { name: 'שיטה סלילנית', latin: 'Acacia raddiana', emoji: '🌳', img: imagePath('acacia-raddiana-near-yotvata.jpg'), desc: 'עץ המדבר המפורסם ביותר בישראל. גזע מפותל וצל רחב. מספק מזון ומחסה לבעלי חיים רבים במדבר.' },
+    { name: 'לוטם המדבר', latin: 'Thymelaea hirsuta', emoji: '🌿', img: imagePath('thymelaea-hirsuta-1.jpg'), desc: 'שיח ירוק-עד נפוץ במדבר הנגב ויהודה. עמיד בפני יובש קיצוני, עליו קטנים ומכוסים שערות.' },
+    { name: 'עירית גדולה', latin: 'Asphodelus ramosus', emoji: '🤍', img: imagePath('asphodelus-ramosus-3.jpg'), desc: 'צמח בעל תפרחת לבנה גבוהה ומרשימה. פורח בחורף ובאביב. שכיח בשולי המדבר ובבתות.' },
+    { name: 'צבר', latin: 'Opuntia ficus-indica', emoji: '🌵', img: imagePath('opuntia-ficus-indica.jpg'), desc: 'קקטוס עם פירות מתוקים. סמל ישראלי. הובא מאמריקה הלטינית ופרוש בכל הארץ, במיוחד ליד יישובים ישנים.' },
+    { name: 'שושנת יריחו', latin: 'Anastatica hierochuntica', emoji: '🌹', img: imagePath('anastatica-hierochuntica-negev.jpg'), desc: 'צמח מדבר מדהים שמתכווץ ליובש ונפתח שוב כשיש מים. נקרא גם "צמח התחייה". ניתן למצוא בנחלות יבשים.' },
+    { name: 'רותם המדבר', latin: 'Retama raetam', emoji: '🌾', img: imagePath('retama-raetam-2.jpg'), desc: 'שיח מדברי גדול עם ענפים ירוקים ופרחים לבנים. מוזכר בתנ"ך — אליהו ישב תחת רותם אחד.' },
+    { name: 'אשחר ארצישראלי', latin: 'Calotropis procera', emoji: '💚', img: imagePath('calotropis-procera-apple-of-sodom.jpg'), desc: 'ה"תפוח של סדום" — צמח מדברי עם פירות מנופחים שמתפוצצים למגע. נפוץ באזור ים המלח.' },
+    { name: 'מלוח קיפח', latin: 'Atriplex halimus', emoji: '🍃', img: imagePath('atriplex-halimus-1.jpg'), desc: 'שיח סבלני למלחות הגדל באזורים צחיחים. עליו כסופים-אפורים. משמש כמאכל בדואי ומספוא לעדרים.' },
 ];
 
 const sites = [
-    { name: 'כפר הנוקדים', tag: 'לינה וחוויות', icon: '🐪', desc: 'אכסניה מדברית בסגנון בדואי, רכיבה על גמלים, לינת אוהלים, סיורי ג\'יפים ותצפית כוכבים. חוויה מדברית אותנטית!', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Kfar_Hanokdim_IMG_4028.JPG/800px-Kfar_Hanokdim_IMG_4028.JPG' },
-    { name: 'מצדה', tag: 'אתר מורשת עולמית', icon: '🏰', desc: 'מבצר הורדוס על צוק מרשים מעל ים המלח. סיפור הגבורה של מרד היהודים ברומאים. אפשר לעלות ברגל או ברכבל.', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Israel-2013-Aerial_21-Masada.jpg/800px-Israel-2013-Aerial_21-Masada.jpg' },
-    { name: 'ים המלח — עין בוקק', tag: 'חוף רחצה', icon: '🏖️', desc: 'הנקודה הנמוכה בעולם (430- מטר). מים עם ריכוז מלח של 34%! צפים בלי מאמץ. חוף חינמי עם מקלחות.', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dead_Sea_by_David_Shankbone.jpg/800px-Dead_Sea_by_David_Shankbone.jpg' },
-    { name: 'עין גדי', tag: 'שמורת טבע', icon: '🌴', desc: 'נאת מדבר עם מפלים, בריכות טבעיות ויעלים. שני מסלולים עיקריים: נחל דוד ונחל ערוגות. מקום קסום!', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Ein_Gedi_Wadi_David_-_panoramio.jpg/800px-Ein_Gedi_Wadi_David_-_panoramio.jpg' },
-    { name: 'נחל צאלים', tag: 'טיול מדברי', icon: '🏜️', desc: 'קניון מדברי מרהיב עם בריכות עונתיות ותצפיות על יעלים. מסלול מהיפים במדבר יהודה.', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Nachal_Tze%27elim_Dead_Sea.jpg/800px-Nachal_Tze%27elim_Dead_Sea.jpg' },
+    { name: 'כפר הנוקדים', tag: 'לינה וחוויות', icon: '🐪', desc: 'אכסניה מדברית בסגנון בדואי, רכיבה על גמלים, לינת אוהלים, סיורי ג\'יפים ותצפית כוכבים. חוויה מדברית אותנטית!', img: imagePath('kfar-hanokdim.jpg') },
+    { name: 'מצדה', tag: 'אתר מורשת עולמית', icon: '🏰', desc: 'מבצר הורדוס על צוק מרשים מעל ים המלח. סיפור הגבורה של מרד היהודים ברומאים. אפשר לעלות ברגל או ברכבל.', img: imagePath('masada-aerial.jpg') },
+    { name: 'ים המלח — עין בוקק', tag: 'חוף רחצה', icon: '🏖️', desc: 'הנקודה הנמוכה בעולם (430- מטר). מים עם ריכוז מלח של 34%! צפים בלי מאמץ. חוף חינמי עם מקלחות.', img: imagePath('dead-sea-ein-bokek.jpg') },
+    { name: 'עין גדי', tag: 'שמורת טבע', icon: '🌴', desc: 'נאת מדבר עם מפלים, בריכות טבעיות ויעלים. שני מסלולים עיקריים: נחל דוד ונחל ערוגות. מקום קסום!', img: imagePath('ein-gedi-wadi-david.jpg') },
+    { name: 'נחל צאלים', tag: 'טיול מדברי', icon: '🏜️', desc: 'קניון מדברי מרהיב עם בריכות עונתיות ותצפיות על יעלים. מסלול מהיפים במדבר יהודה.', img: imagePath('nachal-tzeelim-dead-sea.jpg') },
     { name: 'ערד', tag: 'עיר מדברית', icon: '🏙️', desc: 'עיר באוויר הצלול והיבש ביותר בישראל. מוזיאון ערד, מרכז מבקרים, שוק מקומי בימי שישי.' },
-    { name: 'תל ערד', tag: 'ארכיאולוגיה', icon: '🏛️', desc: 'אתר ארכיאולוגי מתקופת הברונזה. שרידי עיר כנענית ומבצר ישראלי עם מקדש ייחודי. כניסה לגן לאומי.', img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Tel_arad.jpg/800px-Tel_arad.jpg' },
+    { name: 'תל ערד', tag: 'ארכיאולוגיה', icon: '🏛️', desc: 'אתר ארכיאולוגי מתקופת הברונזה. שרידי עיר כנענית ומבצר ישראלי עם מקדש ייחודי. כניסה לגן לאומי.', img: imagePath('tel-arad.jpg') },
     { name: 'מצפה רמון', tag: 'טיול יום', icon: '🕳️', desc: 'המכתש הגדול בעולם! כשעה וחצי נסיעה מערד. מרכז מבקרים, שביל הסלעים ותצפית מרהיבה.' },
 ];
 
@@ -149,6 +151,11 @@ function showSection(section) {
 function renderTrip() {
     document.getElementById('app').innerHTML = `
         <h2 class="section-title">📋 פרטי הטיול</h2>
+        <div class="card" style="text-align:center;background:linear-gradient(135deg,#FFF8E1,#FFF3E0);">
+            <h3>🏕️ אהלן מכפר הנוקדים</h3>
+            <p style="font-size:1.15em;font-weight:bold;color:#D2691E;">זו הזמנה לחופשה לכבוד היומולדת של איתן וזוהר</p>
+            <p>מחכים לכם לסופ"ש משפחתי מדברי, כיפי וחגיגי במיוחד.</p>
+        </div>
         <div class="card" style="text-align:center;">
             <h3>📅 תאריכי הטיול</h3>
             <p style="font-size:1.3em;font-weight:bold;color:#D2691E;">יום שישי-שבת, י״ט-כ׳ ניסן תשפ״ו</p>
@@ -158,19 +165,22 @@ function renderTrip() {
         <div class="card">
             <h3>🗓️ לוח זמנים</h3>
             <div style="margin-top:8px;">
-                <h4 style="color:#D2691E;margin-bottom:8px;">🏜️ יום שישי</h4>
+                <p style="margin-bottom:12px;">להלן הלוז הצפוי להיות במהלך שהותכם:</p>
+                <h4 style="color:#D2691E;margin-bottom:8px;">🏜️ יום שישי 17.04</h4>
                 <div style="border-right:3px solid #D2691E;padding-right:16px;margin-right:8px;">
-                    <p style="margin:8px 0;"><strong>14:00</strong> — הגעה לכפר הנוקדים 🐪</p>
-                    <p style="margin:8px 0;"><strong>14:00-18:30</strong> — התארגנות, סיור בכפר, גמלים</p>
-                    <p style="margin:8px 0;"><strong>18:50</strong> — 🕯️ הדלקת נרות שבת</p>
-                    <p style="margin:8px 0;"><strong>19:30</strong> — 🍽️ ארוחת ערב</p>
-                    <p style="margin:8px 0;"><strong>21:00</strong> — 🔥 מדורה + כוכבים</p>
+                    <p style="margin:8px 0;"><strong>15:00</strong> — קבלת פנים</p>
+                    <p style="margin:8px 0;"><strong>15:00-19:00</strong> — מתחם מים</p>
+                    <p style="margin:8px 0;"><strong>17:00</strong> — איזון אבנים</p>
+                    <p style="margin:8px 0;"><strong>20:00</strong> — סיור לילה <span style="color:#8B4513;">(חובה נעליים סגורות)</span></p>
+                    <p style="margin:8px 0;"><strong>21:00</strong> — ג'אסט דאנס</p>
                 </div>
-                <h4 style="color:#1B2A4A;margin:16px 0 8px;">✡️ שבת</h4>
+                <h4 style="color:#1B2A4A;margin:16px 0 8px;">✡️ יום שבת 18.04</h4>
                 <div style="border-right:3px solid #1B2A4A;padding-right:16px;margin-right:8px;">
-                    <p style="margin:8px 0;"><strong>בוקר</strong> — ☕ ארוחת בוקר</p>
-                    <p style="margin:8px 0;"><strong>אחרי ארוחת בוקר</strong> — 🥾 הליכה למסלול קרוב</p>
-                    <p style="margin:8px 0;"><strong>19:48</strong> — ⭐ צאת שבת</p>
+                    <p style="margin:8px 0;"><strong>09:00-12:30</strong> — מתחם מים</p>
+                    <p style="margin:8px 0;"><strong>09:00-11:00</strong> — רכיבה על גמלים <span style="color:#8B4513;">(בתשלום נוסף)</span></p>
+                    <p style="margin:8px 0;"><strong>09:30</strong> — האכלת ארנבים</p>
+                    <p style="margin:8px 0;"><strong>10:00</strong> — האכלת גמלים</p>
+                    <p style="margin:8px 0;"><strong>11:30</strong> — אומנות מדברית</p>
                 </div>
             </div>
         </div>
@@ -253,7 +263,7 @@ function renderAbout() {
             <p>מדבר יהודה משתרע מרכס ההרים של יהודה במערב ועד ים המלח במזרח. שטחו כ-1,500 קמ"ר והוא אחד המדבריות הקטנים והמגוונים בעולם. הפער בגבהים יוצר נופים דרמטיים — מ-1,000 מטר מעל פני הים ועד 430- מטר בים המלח.</p>
         </div>
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Israel-2013-Aerial_21-Masada.jpg/800px-Israel-2013-Aerial_21-Masada.jpg" alt="מצדה ומדבר יהודה" style="width:100%;border-radius:8px;margin-bottom:12px;">
+            <img src="${imagePath('masada-aerial.jpg')}" alt="מצדה ומדבר יהודה" style="width:100%;border-radius:8px;margin-bottom:12px;">
             <h3>📖 היסטוריה</h3>
             <p>האזור עשיר בהיסטוריה: מצדה — מבצר הורדוס ומקום המצור הרומאי האחרון; מערות קומראן — שם נמצאו מגילות ים המלח; תל ערד — עיר כנענית בת 5,000 שנה; ומערות מסתור מימי מרד בר כוכבא.</p>
         </div>
