@@ -172,6 +172,7 @@ function renderTrip() {
                     <p style="margin:8px 0;"><strong>15:00-19:00</strong> — מתחם מים</p>
                     <p style="margin:8px 0;"><strong>17:00</strong> — איזון אבנים</p>
                     <p style="margin:8px 0;"><strong>20:00</strong> — סיור לילה <span style="color:#8B4513;">(חובה נעליים סגורות)</span></p>
+                    <p style="margin:8px 0;"><strong>20:30</strong> — חגיגת יומולדת לאיתן וזוהר</p>
                     <p style="margin:8px 0;"><strong>21:00</strong> — ג'אסט דאנס</p>
                 </div>
                 <h4 style="color:#1B2A4A;margin:16px 0 8px;">✡️ יום שבת 18.04</h4>
