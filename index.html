@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>טיול משפחתי - כפר הנוקדים ומדבר יהודה</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏜️ כפר הנוקדים ומדבר יהודה 🐪</h1>
+        <p class="subtitle">טיול משפחתי</p>
+    </header>
+
+    <main id="app"></main>
+
+    <nav id="bottom-nav">
+        <button class="nav-btn active" data-section="trip" onclick="showSection('trip')">
+            <span class="nav-icon">📋</span>
+            <span class="nav-label">הטיול</span>
+        </button>
+        <button class="nav-btn" data-section="about" onclick="showSection('about')">
+            <span class="nav-icon">🏜️</span>
+            <span class="nav-label">על האזור</span>
+        </button>
+        <button class="nav-btn" data-section="sites" onclick="showSection('sites')">
+            <span class="nav-icon">💧</span>
+            <span class="nav-label">אתרים</span>
+        </button>
+        <button class="nav-btn" data-section="plants" onclick="showSection('plants')">
+            <span class="nav-icon">🌵</span>
+            <span class="nav-label">צמחים</span>
+        </button>
+        <button class="nav-btn" data-section="plant-game" onclick="showSection('plant-game')">
+            <span class="nav-icon">🎯</span>
+            <span class="nav-label">זיהוי</span>
+        </button>
+        <button class="nav-btn" data-section="trails" onclick="showSection('trails')">
+            <span class="nav-icon">🥾</span>
+            <span class="nav-label">מסלולים</span>
+        </button>
+        <button class="nav-btn" data-section="quiz" onclick="showSection('quiz')">
+            <span class="nav-icon">❓</span>
+            <span class="nav-label">חידון</span>
+        </button>
+        <button class="nav-btn" data-section="memory" onclick="showSection('memory')">
+            <span class="nav-icon">🧠</span>
+            <span class="nav-label">זיכרון</span>
+        </button>
+    </nav>
+
+    <div id="confetti-container"></div>
+    <script src="app.js"></script>
+</body>
+</html>
